@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Arrude.io.Communication\Arrude.io.Communication.csproj" />
+    <ProjectReference Include="..\Arrude.io.Exception\Arrude.io.Exception.csproj" />
+    <ProjectReference Include="..\Arrude.io.Infrastructure\Arrude.io.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="UseCases\" />
+  </ItemGroup>
+
+</Project>
